@@ -75,6 +75,10 @@
         "math-grade4-decimal-div-integer.json",
         "math-grade4-fractions-mixed.json",
         "math-grade4-patterns.json",
-        "math-grade4-prisms-cubes.json"
+        "math-grade4-prisms-cubes.json",
+        "science-static-electricity.json",
+        "science-current-nature.json",
+        "science-magnetic-field.json",
+        "science-motor-mechanism.json"
     ]
 }
